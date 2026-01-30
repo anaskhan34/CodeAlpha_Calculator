@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1><i class="fas fa-calculator"></i> Modern Calculator</h1>
+        <p class="subtitle">Perform arithmetic operations with ease</p>
+      </header>
+
+      <main class="calculator-container">
+        <div class="calculator">
+          <!-- Display Screen -->
+          <div class="display-container">
+            <div class="display-history" id="history"></div>
+            <div class="display" id="display">0</div>
+          </div>
+
+          <!-- Calculator Buttons -->
+          <div class="buttons">
+            <!-- First Row -->
+            <button class="btn operator" data-action="clear">
+              <i class="fas fa-backspace"></i> C
+            </button>
+            <button class="btn operator" data-action="clear-entry">CE</button>
+            <button class="btn operator" data-action="percent">%</button>
+            <button class="btn operator" data-action="divide">÷</button>
+
+            <!-- Second Row -->
+            <button class="btn number" data-number="7">7</button>
+            <button class="btn number" data-number="8">8</button>
+            <button class="btn number" data-number="9">9</button>
+            <button class="btn operator" data-action="multiply">×</button>
+
+            <!-- Third Row -->
+            <button class="btn number" data-number="4">4</button>
+            <button class="btn number" data-number="5">5</button>
+            <button class="btn number" data-number="6">6</button>
+            <button class="btn operator" data-action="subtract">−</button>
+
+            <!-- Fourth Row -->
+            <button class="btn number" data-number="1">1</button>
+            <button class="btn number" data-number="2">2</button>
+            <button class="btn number" data-number="3">3</button>
+            <button class="btn operator" data-action="add">+</button>
+
+            <!-- Fifth Row -->
+            <button class="btn number zero" data-number="0">0</button>
+            <button class="btn number" data-number=".">.</button>
+            <button class="btn equals" data-action="equals">=</button>
+          </div>
+
+          <!-- Additional Functions -->
+          <div class="additional-functions">
+            <button class="func-btn" data-action="square">
+              <i class="fas fa-superscript"></i> x²
+            </button>
+            <button class="func-btn" data-action="square-root">
+              <i class="fas fa-square-root-alt"></i> √x
+            </button>
+            <button class="func-btn" data-action="toggle-sign">
+              <i class="fas fa-plus-minus"></i> +/-
+            </button>
+          </div>
+
+          <!-- Keyboard Instructions -->
+          <div class="keyboard-instructions">
+            <p>
+              <i class="fas fa-keyboard"></i> Keyboard Support: Use number keys,
+              +, -, *, /, Enter, Escape
+            </p>
+          </div>
+        </div>
+
+        <!-- Instructions Panel -->
+        <div class="instructions">
+          <h3><i class="fas fa-info-circle"></i> Instructions</h3>
+          <ul>
+            <li>
+              Click buttons or use keyboard to input numbers and operations
+            </li>
+            <li><strong>C</strong>: Clear all (also Escape key)</li>
+            <li><strong>CE</strong>: Clear current entry</li>
+            <li><strong>%</strong>: Percentage calculation</li>
+            <li><strong>=</strong>: Calculate result (also Enter key)</li>
+            <li>Use decimal point for floating numbers</li>
+          </ul>
+
+          <div class="theme-toggle">
+            <button id="theme-switch">
+              <i class="fas fa-moon"></i> Toggle Dark Mode
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>Modern Calculator &copy; 2023 | Made by Muhammad Anas</p>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
